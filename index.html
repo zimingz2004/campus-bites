@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>清水湾 · 餐厅码夹</title><link rel="apple-touch-icon" href="icon180.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#203ea5"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="stylesheet" href="style.css">
+<body><header><div class="wrap"><div class="row"><span class="brand">HKUST　/　清水湾</span>
+<div class="row shortcuts">
+<a class="laundry" href="https://laundry.ust.hk/ldr/app/" target="_blank" rel="noopener noreferrer" aria-label="买洗衣券（Tower B 适用，打开港科大洗衣系统）">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+<rect x="3.5" y="1.75" width="17" height="20.5" rx="3"/><path d="M7 5.5h2m3 0h.1"/><circle cx="12" cy="13.7" r="5.2"/><path d="M7 14q2.5-2.4 5 0t5 0"/>
+</svg>买洗衣券</a>
+<button id="add">＋ 收码</button></div></div>
+<div class="row"><h1>餐厅码夹</h1><strong id="count"></strong></div>
+<div class="row"><span id="sync" role="status">正在读取学校营业表</span><button id="refresh">↻ 刷新</button></div></div></header>
+<main class="wrap"><div class="controls"><div class="row"><input type="search" id="query" aria-label="搜索餐厅" placeholder="搜索店名、楼层或地点"><select id="day" aria-label="选择日期"></select></div><nav><button data-f="all">全部</button><button data-f="open">营业中</button><button data-f="order">可点餐</button><button data-f="fav">★ 收藏</button></nav></div>
+<div id="list"></div><footer>香港时间 · 营业状态按校方时刻表推算，接单以商家为准。<br><a href="https://csoconnect.ust.hk/edm/api/public/opening-hours">逐日营业表</a>　<a href="https://cso.hkust.edu.hk/cat/online_order">点餐目录</a>　<button id="about">保存说明</button></footer></main>
+<dialog id="sheet"><button class="x" aria-label="关闭" onclick="this.parentNode.close()">×</button><div id="content"></div></dialog>
+<script src="stores.js"></script><script src="jsQR.js"></script><script src="qrcode.js"></script><script src="main.js"></script></body></html>
