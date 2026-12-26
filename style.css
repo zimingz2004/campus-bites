@@ -12,6 +12,13 @@ header{color:white;background:var(--blue);padding:calc(13px + env(safe-area-inse
 @media(max-width:380px){.brand{letter-spacing:0}.shortcuts{gap:5px}.shortcuts .laundry,.shortcuts #add{font-size:14px;padding-inline:9px}}
 h1{font-size:31px;letter-spacing:-1px;margin:7px 0}#count{font-size:15px;color:#ffea91}
 #add{background:#ffe566;border-radius:25px;color:#142b6f;padding:8px 16px}#sync,#refresh{font-size:12px;color:#e5ecff}#refresh{padding:6px 0;min-width:49px}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,5.25rem),1fr));background:white;border:1px solid #dfe3ed;border-radius:15px;overflow:hidden;margin-top:14px}
+.phones a{display:grid;justify-items:center;align-content:center;gap:2px;min-height:64px;font-size:.8125rem;font-variant-numeric:tabular-nums}
+.phones a:active,.phones a:hover{background:#eef2ff}
+.phones a:focus-visible{outline-offset:-3px}
+.phones strong{display:flex;align-items:center;gap:4px;color:var(--ink);font-size:.875rem}
+.phones strong svg{width:.875rem;height:.875rem;color:var(--blue)}
+@media(max-width:380px){.phones{grid-template-columns:repeat(2,1fr)}.phones a{min-height:56px}}
 .controls{position:sticky;top:0;background:var(--bg);padding:14px 0 11px;z-index:1}
 input,select{appearance:none;border:1px solid #dfe3ed;background:white;border-radius:14px;width:100%;min-width:0;padding:11px;font-size:16px}
 #day{background:white;color:var(--blue);font-weight:650;flex-basis:126px;font-size:14px;appearance:auto}

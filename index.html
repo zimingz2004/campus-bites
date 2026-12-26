@@ -11,7 +11,15 @@
 <button id="add">＋ 收码</button></div></div>
 <div class="row"><h1>餐厅码夹</h1><strong id="count"></strong></div>
 <div class="row"><span id="sync" role="status">正在读取学校营业表</span><button id="refresh">↻ 刷新</button></div></div></header>
-<main class="wrap"><div class="controls"><div class="row"><input type="search" id="query" aria-label="搜索餐厅" placeholder="搜索店名、楼层或地点"><select id="day" aria-label="选择日期"></select></div><nav><button data-f="all">全部</button><button data-f="open">营业中</button><button data-f="order">可点餐</button><button data-f="fav">★ 收藏</button></nav></div>
+<main class="wrap">
+<section class="phones" aria-label="清水湾校园常用电话">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.3 2.5H4a2 2 0 0 0-2 2A18 18 0 0 0 19.5 22a2 2 0 0 0 2-2v-2.4a2 2 0 0 0-1.6-2l-3.8-.9a2 2 0 0 0-1.9.6l-1.4 1.4a15 15 0 0 1-5.5-5.5l1.4-1.4a2 2 0 0 0 .6-1.9l-.9-3.8a2 2 0 0 0-2.1-1.6Z"/></symbol></svg>
+<a href="tel:+85223350893"><strong><svg aria-hidden="true"><use href="#phone"/></svg>室内泳池</strong>2335 0893</a>
+<a href="tel:+85223588684"><strong><svg aria-hidden="true"><use href="#phone"/></svg>室外泳池</strong>2358 8684</a>
+<a href="tel:+85223588580"><strong><svg aria-hidden="true"><use href="#phone"/></svg>学生牙科</strong>2358 8580</a>
+<a href="tel:+85223586670"><strong><svg aria-hidden="true"><use href="#phone"/></svg>校医诊所</strong>2358 6670</a>
+</section>
+<div class="controls"><div class="row"><input type="search" id="query" aria-label="搜索餐厅" placeholder="搜索店名、楼层或地点"><select id="day" aria-label="选择日期"></select></div><nav><button data-f="all">全部</button><button data-f="open">营业中</button><button data-f="order">可点餐</button><button data-f="fav">★ 收藏</button></nav></div>
 <div id="list"></div><footer>香港时间 · 营业状态按校方时刻表推算，接单以商家为准。<br><a href="https://csoconnect.ust.hk/edm/api/public/opening-hours">逐日营业表</a>　<a href="https://cso.hkust.edu.hk/cat/online_order">点餐目录</a>　<button id="about">保存说明</button></footer></main>
 <dialog id="sheet"><button class="x" aria-label="关闭" onclick="this.parentNode.close()">×</button><div id="content"></div></dialog>
 <script src="stores.js"></script><script src="jsQR.js"></script><script src="qrcode.js"></script><script src="main.js"></script></body></html>
